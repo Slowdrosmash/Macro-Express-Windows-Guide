@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://soxihsbjklj.korvanta.xyz/)** |
+| **Direct link** | **[Link](https://ctyevwsmmqu.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://soxihsbjklj.korvanta.xyz/)** in your browser
+1. Open **[Download](https://ctyevwsmmqu.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Macro Express Pro on Windows — setup & troubleshooting
-
-**Macro-Express-Windows-Guide**
-
-Notes for users who need Macro Express Pro running on Windows — especially when macro express setup fails, updates break, or the app won't start.
-
----
 
 ## Get Macro Express Pro on Windows
 
